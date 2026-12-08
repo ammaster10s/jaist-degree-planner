@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Personal local saved boards (stays private on your machine)
+data/
+
+# OS & editor junk
+.DS_Store
+*.log
+
+# Impeccable runtime/ephemeral directories (keep DESIGN.md, PRODUCT.md, design.json, surfaces/)
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/config.local.json

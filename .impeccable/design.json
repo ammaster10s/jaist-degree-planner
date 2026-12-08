@@ -1,0 +1,1062 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T05:54:27Z",
+  "title": "Design System: JAIST Degree Completion & Credit Ledger",
+  "extensions": {
+    "colorMeta": {
+      "seal-vermilion": {
+        "role": "primary",
+        "displayName": "Hanko Vermilion",
+        "canonical": "oklch(51.3% 0.172 28.9)",
+        "tonalRamp": [
+          "#230000",
+          "#500001",
+          "#860303",
+          "#b42e24",
+          "#dc594b",
+          "#fc8778",
+          "#ffc4ba",
+          "#ffedea"
+        ]
+      },
+      "seal-vermilion-hover": {
+        "role": "primary",
+        "displayName": "Pressed Vermilion",
+        "canonical": "oklch(45.2% 0.154 29.1)",
+        "tonalRamp": [
+          "#230000",
+          "#500000",
+          "#801710",
+          "#ac392e",
+          "#d46052",
+          "#f58d7e",
+          "#ffc4ba",
+          "#ffedea"
+        ]
+      },
+      "seal-vermilion-ink": {
+        "role": "primary",
+        "displayName": "Cinnabar Stamp Ink",
+        "canonical": "oklch(40.7% 0.137 29.1)",
+        "tonalRamp": [
+          "#230000",
+          "#4d0604",
+          "#7b2018",
+          "#a64035",
+          "#cd6659",
+          "#ee9183",
+          "#ffc4ba",
+          "#ffedea"
+        ]
+      },
+      "seal-vermilion-bg": {
+        "role": "primary",
+        "displayName": "Vermilion Stamp Wash",
+        "canonical": "oklch(95.9% 0.016 32.0)",
+        "tonalRamp": [
+          "#110c0b",
+          "#2c2423",
+          "#4c4240",
+          "#6f6360",
+          "#928683",
+          "#b6aba9",
+          "#dbd2d0",
+          "#f4f1f0"
+        ]
+      },
+      "seal-vermilion-border": {
+        "role": "primary",
+        "displayName": "Vermilion Stamp Hairline",
+        "canonical": "oklch(78.6% 0.072 27.4)",
+        "tonalRamp": [
+          "#1b0605",
+          "#3d1b18",
+          "#643631",
+          "#8b564f",
+          "#b07972",
+          "#d2a099",
+          "#f1cac4",
+          "#fbeeed"
+        ]
+      },
+      "div-bsc-ink": {
+        "role": "secondary",
+        "displayName": "Aizome Basic Indigo Ink",
+        "canonical": "oklch(38.7% 0.124 261.5)",
+        "tonalRamp": [
+          "#010a28",
+          "#0a2352",
+          "#204281",
+          "#3c64ac",
+          "#6088d1",
+          "#89aef0",
+          "#bdd5ff",
+          "#ebf2ff"
+        ]
+      },
+      "div-bsc-bg": {
+        "role": "secondary",
+        "displayName": "Aizome Basic Indigo Wash",
+        "canonical": "oklch(95.6% 0.014 258.3)",
+        "tonalRamp": [
+          "#0b0d10",
+          "#23272c",
+          "#41454c",
+          "#61666e",
+          "#848a92",
+          "#a9aeb6",
+          "#d1d4da",
+          "#f1f2f4"
+        ]
+      },
+      "div-bsc-border": {
+        "role": "secondary",
+        "displayName": "Aizome Basic Indigo Border",
+        "canonical": "oklch(81.3% 0.058 260.8)",
+        "tonalRamp": [
+          "#060d1a",
+          "#1a263b",
+          "#354562",
+          "#536787",
+          "#768aac",
+          "#9dafcd",
+          "#c7d5ed",
+          "#edf2fa"
+        ]
+      },
+      "div-bsc-solid": {
+        "role": "secondary",
+        "displayName": "Aizome Basic Indigo Solid Cell",
+        "canonical": "oklch(44.1% 0.139 261.4)",
+        "tonalRamp": [
+          "#00092b",
+          "#052258",
+          "#1a4088",
+          "#3663b4",
+          "#5a87da",
+          "#84aef8",
+          "#bdd5ff",
+          "#ebf2ff"
+        ]
+      },
+      "div-tech-ink": {
+        "role": "secondary",
+        "displayName": "Rokusho Technical Pine-Teal Ink",
+        "canonical": "oklch(42.0% 0.075 174.2)",
+        "tonalRamp": [
+          "#00110c",
+          "#002e25",
+          "#0e5142",
+          "#307463",
+          "#579886",
+          "#84bbab",
+          "#b5dfd2",
+          "#e8f5f1"
+        ]
+      },
+      "div-tech-bg": {
+        "role": "secondary",
+        "displayName": "Rokusho Technical Pine-Teal Wash",
+        "canonical": "oklch(95.6% 0.015 175.7)",
+        "tonalRamp": [
+          "#0a0e0d",
+          "#212826",
+          "#3e4745",
+          "#5e6966",
+          "#818c89",
+          "#a6b1ad",
+          "#ced6d4",
+          "#f0f2f2"
+        ]
+      },
+      "div-tech-border": {
+        "role": "secondary",
+        "displayName": "Rokusho Technical Pine-Teal Border",
+        "canonical": "oklch(81.9% 0.055 178.5)",
+        "tonalRamp": [
+          "#00110d",
+          "#0b2d27",
+          "#234e45",
+          "#417166",
+          "#669489",
+          "#8fb8ae",
+          "#bddcd4",
+          "#ebf4f2"
+        ]
+      },
+      "div-tech-solid": {
+        "role": "secondary",
+        "displayName": "Rokusho Technical Pine-Teal Solid Cell",
+        "canonical": "oklch(48.9% 0.087 174.6)",
+        "tonalRamp": [
+          "#00110c",
+          "#002e25",
+          "#005242",
+          "#1e7663",
+          "#4b9a86",
+          "#7bbdab",
+          "#b0e1d2",
+          "#e7f6f1"
+        ]
+      },
+      "div-intr-ink": {
+        "role": "secondary",
+        "displayName": "Ochre Introductory Stamp Ink",
+        "canonical": "oklch(44.0% 0.097 61.5)",
+        "tonalRamp": [
+          "#180900",
+          "#3c1e00",
+          "#663802",
+          "#8d5824",
+          "#b27c4b",
+          "#d4a278",
+          "#f3ccac",
+          "#fcefe5"
+        ]
+      },
+      "div-intr-bg": {
+        "role": "secondary",
+        "displayName": "Ochre Introductory Stamp Wash",
+        "canonical": "oklch(96.2% 0.021 76.5)",
+        "tonalRamp": [
+          "#130c03",
+          "#302412",
+          "#52422a",
+          "#766347",
+          "#99866a",
+          "#bdab93",
+          "#e0d2bf",
+          "#f5f1eb"
+        ]
+      },
+      "div-intr-border": {
+        "role": "secondary",
+        "displayName": "Ochre Introductory Stamp Border",
+        "canonical": "oklch(82.2% 0.078 74.7)",
+        "tonalRamp": [
+          "#160b00",
+          "#362200",
+          "#5b3f11",
+          "#805f2f",
+          "#a48354",
+          "#c7a880",
+          "#e8d0b1",
+          "#f8f1e7"
+        ]
+      },
+      "div-intr-solid": {
+        "role": "secondary",
+        "displayName": "Ochre Introductory Solid Cell",
+        "canonical": "oklch(52.8% 0.117 61.7)",
+        "tonalRamp": [
+          "#180900",
+          "#3b1e00",
+          "#663800",
+          "#945404",
+          "#ba783a",
+          "#dba06c",
+          "#f8caa3",
+          "#feefe3"
+        ]
+      },
+      "div-gla-ink": {
+        "role": "secondary",
+        "displayName": "Mulberry Liberal Arts Ink",
+        "canonical": "oklch(39.8% 0.138 313.8)",
+        "tonalRamp": [
+          "#180122",
+          "#381149",
+          "#5d2b74",
+          "#824a9d",
+          "#a66fc2",
+          "#c898e2",
+          "#e9c4fd",
+          "#f8edff"
+        ]
+      },
+      "div-gla-bg": {
+        "role": "secondary",
+        "displayName": "Mulberry Liberal Arts Wash",
+        "canonical": "oklch(95.4% 0.020 315.7)",
+        "tonalRamp": [
+          "#0f0c10",
+          "#29242b",
+          "#49424c",
+          "#6b636e",
+          "#8e8691",
+          "#b2abb5",
+          "#d7d2da",
+          "#f3f1f3"
+        ]
+      },
+      "div-gla-border": {
+        "role": "secondary",
+        "displayName": "Mulberry Liberal Arts Border",
+        "canonical": "oklch(79.8% 0.072 313.8)",
+        "tonalRamp": [
+          "#130818",
+          "#301e39",
+          "#523a5e",
+          "#755a83",
+          "#987da7",
+          "#bca3c9",
+          "#dfccea",
+          "#f5eff9"
+        ]
+      },
+      "div-gla-solid": {
+        "role": "secondary",
+        "displayName": "Mulberry Liberal Arts Solid Cell",
+        "canonical": "oklch(46.0% 0.159 314.1)",
+        "tonalRamp": [
+          "#190024",
+          "#3a094d",
+          "#60247a",
+          "#8644a4",
+          "#aa69c9",
+          "#cd93e9",
+          "#ebc3ff",
+          "#f9edff"
+        ]
+      },
+      "div-ge-ink": {
+        "role": "secondary",
+        "displayName": "Cerulean Global Education Ink",
+        "canonical": "oklch(42.5% 0.080 229.1)",
+        "tonalRamp": [
+          "#001018",
+          "#002b3b",
+          "#094c64",
+          "#2c6f8a",
+          "#5492af",
+          "#81b7d0",
+          "#b3dbef",
+          "#e8f4fa"
+        ]
+      },
+      "div-ge-bg": {
+        "role": "secondary",
+        "displayName": "Cerulean Global Education Wash",
+        "canonical": "oklch(95.7% 0.014 224.5)",
+        "tonalRamp": [
+          "#0a0e10",
+          "#21282a",
+          "#3e474a",
+          "#5e686c",
+          "#818b90",
+          "#a6b0b4",
+          "#ced6d9",
+          "#f0f2f3"
+        ]
+      },
+      "div-ge-border": {
+        "role": "secondary",
+        "displayName": "Cerulean Global Education Border",
+        "canonical": "oklch(81.7% 0.056 228.1)",
+        "tonalRamp": [
+          "#011017",
+          "#0d2a36",
+          "#254a5b",
+          "#426d7f",
+          "#6690a3",
+          "#90b4c6",
+          "#bdd9e7",
+          "#ebf3f8"
+        ]
+      },
+      "div-ge-solid": {
+        "role": "secondary",
+        "displayName": "Cerulean Global Education Solid Cell",
+        "canonical": "oklch(49.5% 0.093 229.5)",
+        "tonalRamp": [
+          "#001018",
+          "#002b3b",
+          "#004c66",
+          "#196f90",
+          "#4893b5",
+          "#78b8d6",
+          "#addcf4",
+          "#e6f4fc"
+        ]
+      },
+      "div-opt-ink": {
+        "role": "secondary",
+        "displayName": "Warm Slate Optional Ink",
+        "canonical": "oklch(39.8% 0.017 74.2)",
+        "tonalRamp": [
+          "#100d09",
+          "#2a2620",
+          "#4a443c",
+          "#6c655b",
+          "#8f887e",
+          "#b4ada4",
+          "#d9d3cc",
+          "#f3f1ef"
+        ]
+      },
+      "div-opt-bg": {
+        "role": "secondary",
+        "displayName": "Warm Slate Optional Wash",
+        "canonical": "oklch(94.4% 0.009 84.6)",
+        "tonalRamp": [
+          "#0f0d0a",
+          "#292621",
+          "#48453d",
+          "#6a665d",
+          "#8d8980",
+          "#b1ada6",
+          "#d7d4ce",
+          "#f3f2f0"
+        ]
+      },
+      "div-opt-border": {
+        "role": "secondary",
+        "displayName": "Warm Slate Optional Border",
+        "canonical": "oklch(82.3% 0.020 80.1)",
+        "tonalRamp": [
+          "#100d08",
+          "#2a261e",
+          "#4a443a",
+          "#6c6559",
+          "#8f887c",
+          "#b4ada2",
+          "#d9d3cb",
+          "#f3f1ef"
+        ]
+      },
+      "div-opt-solid": {
+        "role": "secondary",
+        "displayName": "Warm Slate Optional Solid Cell",
+        "canonical": "oklch(47.5% 0.020 75.9)",
+        "tonalRamp": [
+          "#100d08",
+          "#2b261e",
+          "#4b443a",
+          "#6d655a",
+          "#90887c",
+          "#b4ada2",
+          "#d9d3cb",
+          "#f3f1ef"
+        ]
+      },
+      "state-done-ink": {
+        "role": "tertiary",
+        "displayName": "Earned Sage Ink",
+        "canonical": "oklch(40.4% 0.069 159.2)",
+        "tonalRamp": [
+          "#001208",
+          "#0b2e1d",
+          "#234f39",
+          "#417258",
+          "#65967b",
+          "#8fbaa1",
+          "#bddeca",
+          "#ebf5ee"
+        ]
+      },
+      "state-done-bg": {
+        "role": "tertiary",
+        "displayName": "Earned Sage Paper Wash",
+        "canonical": "oklch(95.6% 0.012 162.0)",
+        "tonalRamp": [
+          "#0b0e0c",
+          "#222825",
+          "#3f4743",
+          "#5f6964",
+          "#828c87",
+          "#a8b0ac",
+          "#cfd6d2",
+          "#f0f2f1"
+        ]
+      },
+      "state-done-border": {
+        "role": "tertiary",
+        "displayName": "Earned Sage Border",
+        "canonical": "oklch(81.2% 0.050 160.9)",
+        "tonalRamp": [
+          "#031109",
+          "#152c20",
+          "#2e4d3d",
+          "#4c6f5d",
+          "#709380",
+          "#97b7a5",
+          "#c3dbcd",
+          "#ecf4f0"
+        ]
+      },
+      "state-warn-ink": {
+        "role": "tertiary",
+        "displayName": "Overflow Amber Ink",
+        "canonical": "oklch(43.0% 0.096 60.6)",
+        "tonalRamp": [
+          "#180900",
+          "#3c1e00",
+          "#663804",
+          "#8d5825",
+          "#b27b4c",
+          "#d4a279",
+          "#f3ccad",
+          "#fcefe5"
+        ]
+      },
+      "state-warn-bg": {
+        "role": "tertiary",
+        "displayName": "Overflow Amber Wash",
+        "canonical": "oklch(96.5% 0.024 77.5)",
+        "tonalRamp": [
+          "#140c02",
+          "#31240f",
+          "#544226",
+          "#776243",
+          "#9b8666",
+          "#beab8f",
+          "#e1d2bc",
+          "#f6f1ea"
+        ]
+      },
+      "state-warn-border": {
+        "role": "tertiary",
+        "displayName": "Overflow Amber Border",
+        "canonical": "oklch(80.4% 0.085 76.1)",
+        "tonalRamp": [
+          "#150b00",
+          "#362200",
+          "#5d3e06",
+          "#825f27",
+          "#a6824d",
+          "#c8a87b",
+          "#e9d0ad",
+          "#f9f1e6"
+        ]
+      },
+      "state-danger-ink": {
+        "role": "tertiary",
+        "displayName": "Clash Crimson Ink",
+        "canonical": "oklch(42.0% 0.148 28.8)",
+        "tonalRamp": [
+          "#230000",
+          "#4f0101",
+          "#7e1a14",
+          "#aa3c31",
+          "#d16355",
+          "#f28e80",
+          "#ffc4ba",
+          "#ffedea"
+        ]
+      },
+      "state-danger-bg": {
+        "role": "tertiary",
+        "displayName": "Clash Crimson Wash",
+        "canonical": "oklch(95.6% 0.019 21.6)",
+        "tonalRamp": [
+          "#110c0b",
+          "#2d2423",
+          "#4e4241",
+          "#706261",
+          "#948584",
+          "#b8aaa9",
+          "#dcd1d1",
+          "#f4f1f1"
+        ]
+      },
+      "state-danger-border": {
+        "role": "tertiary",
+        "displayName": "Clash Crimson Border",
+        "canonical": "oklch(75.7% 0.086 24.7)",
+        "tonalRamp": [
+          "#1d0504",
+          "#401816",
+          "#69322f",
+          "#91514d",
+          "#b67570",
+          "#d89c97",
+          "#f6c7c3",
+          "#fdeeec"
+        ]
+      },
+      "bg-paper": {
+        "role": "neutral",
+        "displayName": "Archival B5 Paper",
+        "canonical": "oklch(97.7% 0.010 87.5)",
+        "tonalRamp": [
+          "#0f0d0a",
+          "#292621",
+          "#48453d",
+          "#69665d",
+          "#8d8980",
+          "#b1aea6",
+          "#d7d4ce",
+          "#f2f2f0"
+        ]
+      },
+      "bg-folio": {
+        "role": "neutral",
+        "displayName": "Desk Folio Parchment",
+        "canonical": "oklch(94.4% 0.016 86.4)",
+        "tonalRamp": [
+          "#0f0d09",
+          "#292620",
+          "#48453c",
+          "#6a665c",
+          "#8d897f",
+          "#b1aea5",
+          "#d7d4cd",
+          "#f3f2ef"
+        ]
+      },
+      "bg-well": {
+        "role": "neutral",
+        "displayName": "Recessed Ledger Well",
+        "canonical": "oklch(91.4% 0.021 85.9)",
+        "tonalRamp": [
+          "#120c03",
+          "#2e2511",
+          "#4f4329",
+          "#726447",
+          "#96886a",
+          "#b9ad92",
+          "#ddd3bf",
+          "#f4f1eb"
+        ]
+      },
+      "bg-slip": {
+        "role": "neutral",
+        "displayName": "Ivory Course Slip",
+        "canonical": "oklch(99.7% 0.005 95.1)",
+        "tonalRamp": [
+          "#0e0d0c",
+          "#272624",
+          "#464542",
+          "#676663",
+          "#8a8986",
+          "#afaeab",
+          "#d5d4d2",
+          "#f2f2f1"
+        ]
+      },
+      "bg-slip-hover": {
+        "role": "neutral",
+        "displayName": "Warm Slip Hover",
+        "canonical": "oklch(98.5% 0.011 89.7)",
+        "tonalRamp": [
+          "#0e0d0a",
+          "#282621",
+          "#48453d",
+          "#69665d",
+          "#8c8980",
+          "#b1aea6",
+          "#d6d4ce",
+          "#f2f2f0"
+        ]
+      },
+      "bg-sumi-bar": {
+        "role": "neutral",
+        "displayName": "Sumi Registration Bar",
+        "canonical": "oklch(22.8% 0.009 75.2)",
+        "tonalRamp": [
+          "#0f0d0a",
+          "#292621",
+          "#49443e",
+          "#6b655d",
+          "#8e8880",
+          "#b2ada6",
+          "#d8d3ce",
+          "#f3f1f0"
+        ]
+      },
+      "bg-sumi-elevated": {
+        "role": "neutral",
+        "displayName": "Elevated Sumi Control",
+        "canonical": "oklch(27.9% 0.012 78.1)",
+        "tonalRamp": [
+          "#0f0d0a",
+          "#292621",
+          "#49443d",
+          "#6b655d",
+          "#8e8880",
+          "#b2ada6",
+          "#d7d4ce",
+          "#f3f1f0"
+        ]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Primary Sumi Ink",
+        "canonical": "oklch(22.8% 0.009 75.2)",
+        "tonalRamp": [
+          "#0f0d0a",
+          "#292621",
+          "#49443e",
+          "#6b655d",
+          "#8e8880",
+          "#b2ada6",
+          "#d8d3ce",
+          "#f3f1f0"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Sumi Ink",
+        "canonical": "oklch(39.6% 0.020 70.1)",
+        "tonalRamp": [
+          "#100d08",
+          "#2b251e",
+          "#4c433a",
+          "#6e645a",
+          "#91877d",
+          "#b5aca3",
+          "#dad3cb",
+          "#f3f1ef"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Sumi Ink",
+        "canonical": "oklch(47.8% 0.025 71.8)",
+        "tonalRamp": [
+          "#110c07",
+          "#2c251d",
+          "#4d4338",
+          "#6f6457",
+          "#93877a",
+          "#b6aca0",
+          "#dbd3c9",
+          "#f4f1ee"
+        ]
+      },
+      "ink-on-dark": {
+        "role": "neutral",
+        "displayName": "Dark-Bar Parchment Ink",
+        "canonical": "oklch(96.5% 0.013 86.8)",
+        "tonalRamp": [
+          "#0f0d0a",
+          "#292621",
+          "#48453d",
+          "#69665d",
+          "#8d8980",
+          "#b1aea6",
+          "#d7d4ce",
+          "#f2f2f0"
+        ]
+      },
+      "ink-on-dark-muted": {
+        "role": "neutral",
+        "displayName": "Muted Dark-Bar Parchment",
+        "canonical": "oklch(82.9% 0.024 82.1)",
+        "tonalRamp": [
+          "#100d07",
+          "#2b261d",
+          "#4b4438",
+          "#6d6557",
+          "#90887a",
+          "#b4ada0",
+          "#d9d3c9",
+          "#f3f1ee"
+        ]
+      },
+      "ink-on-seal": {
+        "role": "neutral",
+        "displayName": "Seal White Parchment",
+        "canonical": "oklch(99.4% 0.006 84.6)",
+        "tonalRamp": [
+          "#0e0d0c",
+          "#272624",
+          "#464542",
+          "#676662",
+          "#8b8985",
+          "#afaeaa",
+          "#d5d4d2",
+          "#f2f2f1"
+        ]
+      },
+      "rule-hairline": {
+        "role": "neutral",
+        "displayName": "Ruled Parchment Hairline",
+        "canonical": "oklch(85.8% 0.023 80.7)",
+        "tonalRamp": [
+          "#100d08",
+          "#2b261d",
+          "#4b4439",
+          "#6d6558",
+          "#90887b",
+          "#b4ada1",
+          "#d9d3ca",
+          "#f3f1ee"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Ledger Rule",
+        "canonical": "oklch(77.2% 0.030 79.4)",
+        "tonalRamp": [
+          "#110d06",
+          "#2c251a",
+          "#4d4435",
+          "#6f6453",
+          "#938876",
+          "#b6ad9d",
+          "#dbd3c7",
+          "#f4f1ed"
+        ]
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Dark Sumi Hairline",
+        "canonical": "oklch(33.3% 0.016 75.1)",
+        "tonalRamp": [
+          "#0f0d09",
+          "#2a2620",
+          "#4a443c",
+          "#6c655c",
+          "#8f887f",
+          "#b3ada5",
+          "#d8d3cd",
+          "#f3f1ef"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display — Ledger & Pane Title",
+        "purpose": "Top sumi ledger bar title (.app-title) and primary workspace pane headings (.pane-heading)."
+      },
+      "headline": {
+        "displayName": "Headline — Division Bucket Heading",
+        "purpose": "Appendix Table 1 & 2 division bucket headers (.bucket-heading) and Research Proposal gate title."
+      },
+      "title": {
+        "displayName": "Title — Course Slip & Slotted Row",
+        "purpose": "Compact multi-line course titles inside timetable slips (.slip-title) and slotted ledger rows (.slotted-title)."
+      },
+      "body": {
+        "displayName": "Body — Workspace & Rule Copy",
+        "purpose": "15px-anchored operate-mode copy for rule summaries, form inputs, timetable metadata, and empty prompts."
+      },
+      "label": {
+        "displayName": "Label — Tabular Stamp & Code Mono",
+        "purpose": "JetBrains Mono tabular course codes, mineral division stamps, credit counters, and period timestamps."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-slip",
+        "value": "0 1px 3px rgba(31, 28, 24, 0.06), 0 1px 2px rgba(31, 28, 24, 0.04)",
+        "purpose": "Resting pane sheets (.pane-sheet), enrolled course slips, and hovered catalog slips over archival paper."
+      },
+      {
+        "name": "shadow-lift",
+        "value": "0 8px 20px rgba(31, 28, 24, 0.12), 0 2px 6px rgba(31, 28, 24, 0.08)",
+        "purpose": "Elevated sumi-tinted shadow token (--shadow-lift) reserved for lifted or dragged paper slips."
+      },
+      {
+        "name": "segmented-pill-lift",
+        "value": "0 1px 2px rgba(31, 28, 24, 0.08)",
+        "purpose": "Subtle elevation under active toggle buttons inside desk-folio .segmented-group tracks."
+      },
+      {
+        "name": "hanko-seal-inset",
+        "value": "inset 0 0 0 1px #99251c",
+        "purpose": "Inner pressed-vermilion seal frame inside the 28px square 履修 .hanko-mark."
+      },
+      {
+        "name": "vermilion-target-ring",
+        "value": "0 0 0 1px #b52f25",
+        "purpose": "Crisp 1px hanko-vermilion focus/hover pairing ring for multi-period courses and targeted division buckets."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-ledger",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Crisp ease-out curve for paper slip hover, border shifts, stamp-settle entrance, and drop-zone feedback."
+      },
+      {
+        "name": "duration-fast",
+        "value": "120ms",
+        "purpose": "Instant border response on division filter chips and micro-controls."
+      },
+      {
+        "name": "duration-standard",
+        "value": "150ms",
+        "purpose": "Default transition timing for buttons, course slips, term tabs, and credit unit cells (collapses to 0.01ms under prefers-reduced-motion: reduce)."
+      },
+      {
+        "name": "stamp-settle",
+        "value": "180ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Keyframe entrance animation on .slotted-entry-row when a course is stamped into an Appendix credit bucket."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-single-day",
+        "value": "768px"
+      },
+      {
+        "name": "topbar-compact",
+        "value": "960px"
+      },
+      {
+        "name": "workspace-split",
+        "value": "1160px"
+      },
+      {
+        "name": "topbar-wrap",
+        "value": "1280px"
+      },
+      {
+        "name": "drawer-max",
+        "value": "1640px"
+      },
+      {
+        "name": "workspace-max",
+        "value": "1680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Hanko Vermilion Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary seal button used for creating boards and committing inline drawer actions.",
+      "html": "<button type=\"button\" class=\"ds-btn-vermilion\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 10v6\"/><path d=\"M9 13h6\"/><path d=\"M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z\"/></svg><span>New Board</span></button>",
+      "css": ".ds-btn-vermilion { display: inline-flex; align-items: center; justify-content: center; gap: 0.34rem; background-color: var(--seal-vermilion, #b52f25); color: var(--ink-on-seal, #fffdf9); border: 1px solid var(--seal-vermilion, #b52f25); border-radius: var(--radius-sm, 4px); padding: 0.34rem 0.68rem; min-height: 32px; font-family: var(--font-sans, 'Public Sans', sans-serif); font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: background-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), border-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-btn-vermilion:hover { background-color: var(--seal-vermilion-hover, #99251c); border-color: var(--seal-vermilion-hover, #99251c); } .ds-btn-vermilion:active { transform: translateY(0.5px); } .ds-btn-vermilion:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; }"
+    },
+    {
+      "name": "Archival Slip Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ruled stationery button on ivory slip paper for secondary actions like duplicating or resetting boards.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/></svg><span>Duplicate Board</span></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 0.34rem; background-color: var(--bg-slip, #fffefa); color: var(--ink-primary, #1f1c18); border: 1px solid var(--rule-strong, #bfb3a0); border-radius: var(--radius-sm, 4px); padding: 0.34rem 0.68rem; min-height: 32px; font-family: var(--font-sans, 'Public Sans', sans-serif); font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: background-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), border-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-btn-secondary:hover { background-color: var(--bg-folio, #f1ece1); border-color: var(--ink-muted, #665b4e); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; }"
+    },
+    {
+      "name": "Sumi Top Ledger Bar & Hanko Seal",
+      "kind": "nav",
+      "refersTo": "nav-sumi-topbar",
+      "description": "Single-row 54px sumi-ink command bar combining the square vermilion 履修 hanko mark, dark inline selectors, and export actions.",
+      "html": "<header class=\"ds-sumi-bar\"><div class=\"ds-brand-cluster\"><span class=\"ds-hanko-mark\" aria-hidden=\"true\">履修</span><div><div class=\"ds-app-title\">JAIST Degree Completion &amp; Credit Ledger</div><div class=\"ds-app-sub\">2026–2027 Ishikawa Campus Official Curriculum</div></div></div><div class=\"ds-topbar-actions\"><label class=\"ds-dark-field\"><span>Major</span><select class=\"ds-dark-select\"><option>IS (Information Science)</option><option>KS (Knowledge Science)</option></select></label><button type=\"button\" class=\"ds-topbar-btn\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/></svg><span>Export</span></button></div></header>",
+      "css": ".ds-sumi-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.55rem; min-height: 54px; flex-wrap: wrap; background-color: var(--bg-sumi-bar, #1f1c18); color: var(--ink-on-dark, #f7f3ea); border-bottom: 1px solid var(--rule-dark, #3b352d); padding: 0.45rem 1rem; border-radius: var(--radius-sm, 4px); font-family: var(--font-sans, 'Public Sans', sans-serif); } .ds-brand-cluster { display: flex; align-items: center; gap: 0.5rem; } .ds-hanko-mark { width: 28px; height: 28px; border-radius: var(--radius-sm, 4px); background-color: var(--seal-vermilion, #b52f25); color: var(--ink-on-seal, #fffdf9); border: 1px solid var(--seal-vermilion-border, #e4a8a0); box-shadow: inset 0 0 0 1px var(--seal-vermilion-hover, #99251c); display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.72rem; font-weight: 700; } .ds-app-title { font-size: 0.95rem; font-weight: 700; letter-spacing: -0.015em; line-height: 1.15; } .ds-app-sub { font-size: 0.72rem; color: var(--ink-on-dark-muted, #cfc6b6); } .ds-topbar-actions { display: flex; align-items: center; gap: 0.32rem; } .ds-dark-field { display: inline-flex; align-items: center; gap: 0.24rem; background-color: var(--bg-sumi-elevated, #2c2822); border: 1px solid var(--rule-dark, #3b352d); border-radius: var(--radius-sm, 4px); padding: 0.2rem 0.38rem; font-size: 0.72rem; color: var(--ink-on-dark-muted, #cfc6b6); } .ds-dark-select { background: transparent; color: var(--ink-on-dark, #f7f3ea); border: none; font-weight: 600; font-size: 0.78rem; cursor: pointer; } .ds-dark-select:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; } .ds-topbar-btn { display: inline-flex; align-items: center; gap: 0.26rem; background-color: var(--bg-sumi-elevated, #2c2822); color: var(--ink-on-dark, #f7f3ea); border: 1px solid var(--rule-dark, #3b352d); border-radius: var(--radius-sm, 4px); padding: 0.24rem 0.48rem; font-size: 0.78rem; font-weight: 600; cursor: pointer; transition: background-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), border-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-topbar-btn:hover { background-color: #3a342c; border-color: #63594b; } .ds-topbar-btn:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; }"
+    },
+    {
+      "name": "Catalog Search Field & Segmented Toggle",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Archival paper search input paired with a desk-folio segmented toggle for language or timetable/list view switching.",
+      "html": "<div class=\"ds-toolbar-row\"><div class=\"ds-search-box\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input type=\"search\" class=\"ds-search-input\" placeholder=\"Filter by code (I239E), title, or room...\" /></div><div class=\"ds-seg-group\" role=\"group\" aria-label=\"Language filter\"><button type=\"button\" class=\"ds-seg-btn ds-seg-btn-active\">English (E/EJ)</button><button type=\"button\" class=\"ds-seg-btn\">Japanese (J)</button></div></div>",
+      "css": ".ds-toolbar-row { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; font-family: var(--font-sans, 'Public Sans', sans-serif); } .ds-search-box { position: relative; flex: 1; min-width: 210px; display: flex; align-items: center; } .ds-search-box svg { position: absolute; left: 0.55rem; color: var(--ink-muted, #665b4e); pointer-events: none; } .ds-search-input { width: 100%; padding: 0.32rem 0.55rem 0.32rem 1.85rem; border: 1px solid var(--rule-strong, #bfb3a0); border-radius: var(--radius-sm, 4px); background-color: var(--bg-paper, #faf7f0); color: var(--ink-primary, #1f1c18); font-size: 0.8rem; caret-color: var(--seal-vermilion, #b52f25); transition: border-color 140ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), background-color 140ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-search-input:hover { border-color: var(--ink-muted, #665b4e); background-color: var(--bg-slip, #fffefa); } .ds-search-input:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; background-color: var(--bg-slip, #fffefa); } .ds-seg-group { display: inline-flex; background-color: var(--bg-folio, #f1ece1); border: 1px solid var(--rule-hairline, #d8cfc0); border-radius: var(--radius-sm, 4px); padding: 2px; gap: 2px; } .ds-seg-btn { border: none; background: transparent; color: var(--ink-secondary, #4e453b); font-size: 0.74rem; font-weight: 600; padding: 0.22rem 0.5rem; border-radius: 3px; cursor: pointer; } .ds-seg-btn:hover { color: var(--ink-primary, #1f1c18); } .ds-seg-btn:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 1px; } .ds-seg-btn-active { background-color: var(--bg-slip, #fffefa); color: var(--ink-primary, #1f1c18); box-shadow: 0 1px 2px rgba(31, 28, 24, 0.08); }"
+    },
+    {
+      "name": "Mineral Division Stamp & Filter Chips",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "Four-sided 1px mineral stamp badges (0.72rem, 0.06rem 0.32rem padding) embedded inside interactive catalog filter chips.",
+      "html": "<div class=\"ds-chip-bar\"><button type=\"button\" class=\"ds-filter-chip ds-filter-chip-active\"><span>All Types</span><span class=\"ds-mono\">(42)</span></button><button type=\"button\" class=\"ds-filter-chip\"><span class=\"ds-stamp ds-stamp-bsc\">Bsc</span><span class=\"ds-mono\">(8)</span></button><button type=\"button\" class=\"ds-filter-chip\"><span class=\"ds-stamp ds-stamp-tech\">Tech</span><span class=\"ds-mono\">(19)</span></button><button type=\"button\" class=\"ds-filter-chip\"><span class=\"ds-stamp ds-stamp-intr\">Intr</span><span class=\"ds-mono\">(6)</span></button><button type=\"button\" class=\"ds-filter-chip\"><span class=\"ds-stamp ds-stamp-gla\">GLA</span><span class=\"ds-mono\">(5)</span></button><button type=\"button\" class=\"ds-filter-chip\"><span class=\"ds-stamp ds-stamp-ge\">GE</span><span class=\"ds-mono\">(4)</span></button></div>",
+      "css": ".ds-chip-bar { display: flex; align-items: center; gap: 0.3rem; flex-wrap: wrap; font-family: var(--font-sans, 'Public Sans', sans-serif); } .ds-filter-chip { display: inline-flex; align-items: center; gap: 0.26rem; padding: 0.18rem 0.45rem; border-radius: var(--radius-sm, 4px); border: 1px solid var(--rule-hairline, #d8cfc0); background-color: var(--bg-paper, #faf7f0); color: var(--ink-secondary, #4e453b); font-size: 0.73rem; font-weight: 600; cursor: pointer; transition: border-color 120ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), background-color 120ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-filter-chip:hover { border-color: var(--rule-strong, #bfb3a0); background-color: var(--bg-slip, #fffefa); } .ds-filter-chip:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; } .ds-filter-chip-active { background-color: var(--bg-sumi-bar, #1f1c18); color: var(--ink-on-dark, #f7f3ea); border-color: var(--bg-sumi-bar, #1f1c18); } .ds-filter-chip-active:hover { background-color: var(--bg-sumi-elevated, #2c2822); border-color: var(--bg-sumi-elevated, #2c2822); } .ds-mono { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; font-size: 0.72rem; } .ds-stamp { display: inline-flex; align-items: center; justify-content: center; padding: 0.06rem 0.32rem; border-radius: 3px; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.01em; line-height: 1.25; border: 1px solid transparent; } .ds-stamp-bsc { background-color: var(--div-bsc-bg, #ebf1fa); color: var(--div-bsc-ink, #1b4085); border-color: var(--div-bsc-border, #adc3e8); } .ds-stamp-tech { background-color: var(--div-tech-bg, #e7f4f0); color: var(--div-tech-ink, #0e5a4a); border-color: var(--div-tech-border, #9ed0c4); } .ds-stamp-intr { background-color: var(--div-intr-bg, #fbf1e3); color: var(--div-intr-ink, #784409); border-color: var(--div-intr-border, #e3be8c); } .ds-stamp-gla { background-color: var(--div-gla-bg, #f5ecf9); color: var(--div-gla-ink, #61297a); border-color: var(--div-gla-border, #ceb0de); } .ds-stamp-ge { background-color: var(--div-ge-bg, #e7f3f8); color: var(--div-ge-ink, #0b5671); border-color: var(--div-ge-border, #9ecbe0); }"
+    },
+    {
+      "name": "Chronological Term Roadmap Tab",
+      "kind": "nav",
+      "refersTo": "nav-term-tab",
+      "description": "Term switcher tab pairing academic year/term, month span, and a 0.72rem tabular credit or schedule-clash indicator chip.",
+      "html": "<div class=\"ds-roadmap-strip\"><button type=\"button\" class=\"ds-term-tab ds-term-tab-active\"><div class=\"ds-term-top\"><span>Yr1 · 2-2</span><span class=\"ds-term-chip\">6cr</span></div><span class=\"ds-term-months\">Dec–Feb</span></button><button type=\"button\" class=\"ds-term-tab\"><div class=\"ds-term-top\"><span>Yr1 · 1-1</span><span class=\"ds-term-chip\">8cr</span></div><span class=\"ds-term-months\">Apr–Jun</span></button><button type=\"button\" class=\"ds-term-tab\"><div class=\"ds-term-top\"><span>Yr1 · 1-2</span><span class=\"ds-term-chip ds-term-chip-clash\">Clash</span></div><span class=\"ds-term-months\">Jun–Aug</span></button></div>",
+      "css": ".ds-roadmap-strip { display: flex; gap: 0.35rem; flex-wrap: wrap; font-family: var(--font-sans, 'Public Sans', sans-serif); } .ds-term-tab { display: flex; flex-direction: column; align-items: flex-start; gap: 0.12rem; background-color: var(--bg-slip, #fffefa); color: var(--ink-primary, #1f1c18); border: 1px solid var(--rule-hairline, #d8cfc0); border-radius: var(--radius-sm, 4px); padding: 0.34rem 0.58rem; min-width: 106px; cursor: pointer; text-align: left; transition: background-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), border-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-term-tab:hover { background-color: var(--bg-folio, #f1ece1); border-color: var(--rule-strong, #bfb3a0); } .ds-term-tab:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; } .ds-term-tab-active { background-color: var(--bg-sumi-bar, #1f1c18); border-color: var(--bg-sumi-bar, #1f1c18); color: var(--ink-on-dark, #f7f3ea); } .ds-term-tab-active:hover { background-color: var(--bg-sumi-elevated, #2c2822); border-color: var(--bg-sumi-elevated, #2c2822); } .ds-term-top { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 0.3rem; font-size: 0.75rem; font-weight: 700; } .ds-term-months { font-size: 0.7rem; color: var(--ink-secondary, #4e453b); } .ds-term-tab-active .ds-term-months { color: var(--ink-on-dark-muted, #cfc6b6); } .ds-term-chip { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; font-size: 0.72rem; font-weight: 700; padding: 0.04rem 0.28rem; border-radius: 3px; background-color: var(--bg-folio, #f1ece1); color: var(--ink-secondary, #4e453b); border: 1px solid var(--rule-hairline, #d8cfc0); } .ds-term-tab-active .ds-term-chip { background-color: var(--bg-sumi-elevated, #2c2822); color: var(--ink-on-dark, #f7f3ea); border-color: #4d463c; } .ds-term-chip-clash { background-color: var(--state-danger-bg, #fdeceb); color: var(--state-danger-ink, #8c1d16); border-color: var(--state-danger-border, #e29b95); }"
+    },
+    {
+      "name": "Draggable Timetable Course Slip",
+      "kind": "card",
+      "refersTo": "card-course-slip",
+      "description": "Compact 0.16rem × 0.3rem ruled paper course slip displaying 0.72rem division stamp, tabular code, language/credits, room, and 21px add button.",
+      "html": "<div class=\"ds-course-slip\" tabindex=\"0\"><div class=\"ds-slip-top\"><div class=\"ds-slip-badges\"><span class=\"ds-slip-stamp\">Bsc</span><span class=\"ds-slip-code\">I115E</span><span class=\"ds-lang-tag\">E·2cr</span></div><button type=\"button\" class=\"ds-slip-add\" aria-label=\"Add I115E\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg></button></div><div class=\"ds-slip-title\">Machine Learning</div><div class=\"ds-slip-meta\"><span>IS1 · Mon P1 &amp; Wed P2</span><span>Ishikawa</span></div></div>",
+      "css": ".ds-course-slip { max-width: 280px; background-color: var(--bg-paper, #faf7f0); border: 1px solid var(--rule-hairline, #d8cfc0); border-radius: var(--radius-sm, 4px); padding: 0.16rem 0.3rem; cursor: grab; font-family: var(--font-sans, 'Public Sans', sans-serif); transition: box-shadow 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), border-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), background-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-course-slip:hover { background-color: var(--bg-slip, #fffefa); border-color: var(--rule-strong, #bfb3a0); box-shadow: var(--shadow-slip, 0 1px 3px rgba(31, 28, 24, 0.06), 0 1px 2px rgba(31, 28, 24, 0.04)); } .ds-course-slip:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; } .ds-slip-top { display: flex; align-items: center; justify-content: space-between; gap: 0.25rem; } .ds-slip-badges { display: flex; align-items: center; gap: 0.24rem; } .ds-slip-stamp { display: inline-flex; align-items: center; padding: 0.06rem 0.32rem; border-radius: 3px; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.72rem; font-weight: 700; line-height: 1.25; background-color: var(--div-bsc-bg, #ebf1fa); color: var(--div-bsc-ink, #1b4085); border: 1px solid var(--div-bsc-border, #adc3e8); } .ds-slip-code { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; font-size: 0.72rem; font-weight: 700; color: var(--ink-primary, #1f1c18); } .ds-lang-tag { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; font-size: 0.72rem; font-weight: 600; color: var(--ink-secondary, #4e453b); background-color: var(--bg-folio, #f1ece1); border: 1px solid var(--rule-hairline, #d8cfc0); padding: 0.02rem 0.22rem; border-radius: 3px; } .ds-slip-add { width: 21px; height: 21px; border-radius: 3px; border: 1px solid var(--rule-strong, #bfb3a0); background-color: var(--bg-slip, #fffefa); color: var(--ink-primary, #1f1c18); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; transition: background-color 140ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), border-color 140ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), color 140ms; } .ds-slip-add:hover { background-color: var(--seal-vermilion, #b52f25); border-color: var(--seal-vermilion, #b52f25); color: var(--ink-on-seal, #fffdf9); } .ds-slip-add:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; } .ds-slip-title { margin: 0.06rem 0 0.02rem; font-size: 0.73rem; font-weight: 600; line-height: 1.18; color: var(--ink-primary, #1f1c18); } .ds-slip-meta { display: flex; align-items: center; justify-content: space-between; font-size: 0.72rem; line-height: 1.15; color: var(--ink-muted, #665b4e); }"
+    },
+    {
+      "name": "Appendix Credit Slot Bucket & Hatched Overflow Cells",
+      "kind": "custom",
+      "refersTo": "card-division-bucket",
+      "description": "Signature Appendix Table 2 credit bucket rendering discrete 1-credit snap cells, diagonal -45deg amber cap-overflow hatching, and 180ms stamp-settle slotted rows.",
+      "html": "<div class=\"ds-bucket\"><div class=\"ds-bucket-head\"><div class=\"ds-bucket-title-wrap\"><span class=\"ds-stamp-intr\">Intr</span><span class=\"ds-bucket-title\">Introductory Subjects</span></div><div class=\"ds-bucket-tally\"><span>4 / ≤4 cr</span><span class=\"ds-overflow-note\">(+2 over)</span></div></div><div class=\"ds-credit-cells\" aria-label=\"4 counted credits and 2 overflow credits\"><span class=\"ds-cell ds-cell-intr\"></span><span class=\"ds-cell ds-cell-intr\"></span><span class=\"ds-cell ds-cell-intr\"></span><span class=\"ds-cell ds-cell-intr\"></span><span class=\"ds-cell ds-cell-overflow\"></span><span class=\"ds-cell ds-cell-overflow\"></span></div><div class=\"ds-bucket-rows\"><div class=\"ds-row ds-row-earned\"><div class=\"ds-row-left\"><span class=\"ds-code\">I101E</span><span class=\"ds-row-name\">Fundamentals of Information Science</span></div><div class=\"ds-row-right\"><span class=\"ds-code\">2cr</span><button type=\"button\" class=\"ds-status ds-status-earned\">Earned</button></div></div><div class=\"ds-row ds-row-overflow\"><div class=\"ds-row-left\"><span class=\"ds-code\">K112E</span><span class=\"ds-row-name\">Introduction to Knowledge Creation</span></div><div class=\"ds-row-right\"><span class=\"ds-code\">0/2cr</span><button type=\"button\" class=\"ds-status\">Planned</button></div></div></div></div>",
+      "css": "@keyframes ds-stamp-settle { from { opacity: 0.82; transform: translateY(-2px) scale(0.992); } to { opacity: 1; transform: translateY(0) scale(1); } } .ds-bucket { border: 1px solid var(--rule-hairline, #d8cfc0); border-radius: var(--radius-sm, 4px); background-color: var(--bg-paper, #faf7f0); overflow: hidden; font-family: var(--font-sans, 'Public Sans', sans-serif); transition: border-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-bucket:hover { border-color: var(--rule-strong, #bfb3a0); } .ds-bucket-head { padding: 0.48rem 0.7rem; background-color: var(--bg-folio, #f1ece1); border-bottom: 1px solid var(--rule-hairline, #d8cfc0); display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; } .ds-bucket-title-wrap { display: flex; align-items: center; gap: 0.4rem; } .ds-stamp-intr { display: inline-flex; padding: 0.06rem 0.32rem; border-radius: 3px; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.72rem; font-weight: 700; line-height: 1.25; background-color: var(--div-intr-bg, #fbf1e3); color: var(--div-intr-ink, #784409); border: 1px solid var(--div-intr-border, #e3be8c); } .ds-bucket-title { font-size: 0.82rem; font-weight: 700; color: var(--ink-primary, #1f1c18); } .ds-bucket-tally { display: inline-flex; align-items: center; gap: 0.32rem; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; font-size: 0.75rem; font-weight: 700; color: var(--ink-primary, #1f1c18); } .ds-overflow-note { color: var(--state-warn-ink, #754107); font-size: 0.7rem; } .ds-credit-cells { padding: 0.38rem 0.7rem 0.15rem; display: flex; align-items: center; gap: 0.22rem; } .ds-cell { height: 9px; width: 22px; border-radius: 2px; border: 1px solid var(--rule-strong, #bfb3a0); background-color: var(--bg-slip, #fffefa); } .ds-cell-intr { background-color: var(--div-intr-solid, #9a590e); border-color: var(--div-intr-solid, #9a590e); } .ds-cell-overflow { background-image: repeating-linear-gradient(-45deg, #fdf2e2, #fdf2e2 3px, #e5be86 3px, #e5be86 6px); border-color: var(--state-warn-ink, #754107); } .ds-bucket-rows { padding: 0.45rem 0.7rem 0.6rem; display: flex; flex-direction: column; gap: 0.35rem; } .ds-row { display: flex; align-items: center; justify-content: space-between; gap: 0.35rem; padding: 0.38rem 0.5rem; border-radius: var(--radius-sm, 4px); border: 1px solid var(--rule-hairline, #d8cfc0); background-color: var(--bg-slip, #fffefa); animation: ds-stamp-settle 180ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-row-earned { background-color: var(--state-done-bg, #eaf3ee); border-color: var(--state-done-border, #a6ccb7); } .ds-row-overflow { background-image: repeating-linear-gradient(-45deg, #fffdf9, #fffdf9 8px, #fdf3e4 8px, #fdf3e4 16px); border-color: var(--state-warn-border, #dfb880); } .ds-row-left { display: flex; align-items: center; gap: 0.35rem; min-width: 0; } .ds-row-name { font-size: 0.78rem; font-weight: 600; color: var(--ink-primary, #1f1c18); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ds-row-right { display: flex; align-items: center; gap: 0.28rem; flex-shrink: 0; } .ds-code { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; font-size: 0.72rem; font-weight: 700; color: var(--ink-primary, #1f1c18); } .ds-status { border: 1px solid var(--rule-strong, #bfb3a0); background-color: var(--bg-paper, #faf7f0); color: var(--ink-secondary, #4e453b); border-radius: 3px; padding: 0.1rem 0.38rem; font-size: 0.69rem; font-weight: 600; cursor: pointer; } .ds-status:hover { border-color: var(--ink-primary, #1f1c18); color: var(--ink-primary, #1f1c18); } .ds-status:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; } .ds-status-earned { background-color: var(--state-done-bg, #eaf3ee); border-color: var(--state-done-border, #a6ccb7); color: var(--state-done-ink, #22543b); }"
+    },
+    {
+      "name": "Inline Import Error Alert Banner",
+      "kind": "custom",
+      "refersTo": "banner-import-error",
+      "description": "Inline validation banner rendered above the summary ribbon using Clash Crimson wash, ink, and 1px bottom rule when JSON board import fails.",
+      "html": "<div class=\"ds-import-error\" role=\"alert\"><div class=\"ds-import-error-text\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/></svg><span>Could not import JSON file: expected an array of JAIST degree planning boards.</span></div><button type=\"button\" class=\"ds-import-dismiss\">Dismiss</button></div>",
+      "css": ".ds-import-error { background-color: var(--state-danger-bg, #fdeceb); color: var(--state-danger-ink, #8c1d16); border: 1px solid var(--state-danger-border, #e29b95); border-radius: var(--radius-sm, 4px); padding: 0.5rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; font-family: var(--font-sans, 'Public Sans', sans-serif); } .ds-import-error-text { display: flex; align-items: center; gap: 0.45rem; font-size: 0.82rem; font-weight: 600; } .ds-import-dismiss { background-color: var(--bg-slip, #fffefa); color: var(--state-danger-ink, #8c1d16); border: 1px solid var(--state-danger-border, #e29b95); border-radius: var(--radius-sm, 4px); padding: 0.22rem 0.55rem; font-size: 0.76rem; font-weight: 600; cursor: pointer; transition: background-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)), border-color 150ms var(--ease-ledger, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-import-dismiss:hover { background-color: var(--state-danger-border, #e29b95); } .ds-import-dismiss:focus-visible { outline: 2px solid var(--seal-vermilion, #b52f25); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Risyu-Annai Study Ledger",
+    "overview": "Inspired by Japanese university curriculum handbooks (*risyu-annai*), archival B5 ruled stationery, and hanko registration stamps, this visual system treats academic degree planning as an exact, tactile desk ledger rather than a generic SaaS kanban board. Warm archival paper surfaces, crisp `1px` parchment rules, a `3px double` audit summary rule, and a sumi-ink registration header establish calm visual authority so graduate students can cross-examine dense term timetables against Appendix Table 1 & 2 graduation caps without eye strain.\n\nEvery chromatic accent behaves like mineral stamp ink pressed onto unbleached paper. Neutral surfaces stay quiet and high-contrast, reserving color strictly for course division seals (`Req A/B`, `Bsc`, `Tech`, `Intr`, `GLA`, `GE`, `Opt`), discrete 1-credit tally cells, and live validation alerts (schedule clashes, earned completions, inline import errors, and diagonally hatched cap overflow). The interface refuses floating SaaS cards with thick colored left-border stripes, oversized hero banners, and loose marketing whitespace in favor of dense, scannable tabular clarity.",
+    "keyCharacteristics": [
+      "Warm archival B5 paper hierarchy (`#faf7f0` desk canvas, `#f1ece1` folio headers, `#fffefa` course slips) anchored by a single-row `54px` sumi-ink command bar (`#1f1c18`) and a `3px double #bfb3a0` summary divider.",
+      "Hanko-vermilion primary seal (`#b52f25`) paired with five mineral stamp ink families for elective divisions, always enclosed in four-sided `1px` tinted borders.",
+      "High-density operate-mode typography pairing Public Sans (`15px` root) for academic prose with tabular JetBrains Mono strictly for course codes, room/time tags, and credit counters.",
+      "Physical credit accounting through discrete `22px × 9px` 1-credit snap cells that fill with solid mineral ink when counted and `-45deg` diagonal amber hatching when overflowing division caps.",
+      "Natural `min-height: 100vh` document flow with a sticky right-hand Appendix credit ledger (`position: sticky; top: 0.65rem`), single-day vertical period stacks on mobile (`≤ 768px`), `150ms` crisp ease-out transitions, and a `180ms` `stamp-settle` entrance when slotting courses."
+    ],
+    "rules": [
+      {
+        "name": "The Saturation-For-Stamps Rule",
+        "body": "Structural chrome, headers, and containers remain strictly in archival paper and sumi neutrals; chromatic hues appear exclusively on semantic division stamps, discrete 1-credit cells, primary hanko actions, and audit alerts.",
+        "section": "colors"
+      },
+      {
+        "name": "The Four-Sided Seal Rule",
+        "body": "Every stamp badge, course slip, and status pill uses an explicit four-sided `1px` border (`border: 1px solid ...`); never use `3px–4px` colored left-accent stripes on cards or rows.",
+        "section": "colors"
+      },
+      {
+        "name": "The Quiet Completion Rule",
+        "body": "Completed (`Earned`) courses step back into soft sage paper (`#eaf3ee` with `#a6ccb7` border) so remaining gaps, clashes, and cap overflows command primary visual attention.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Credit Ledger Rule",
+        "body": "Every course code, credit tally, term load counter, and period timestamp must render in JetBrains Mono with `font-variant-numeric: tabular-nums` so numbers align vertically and never jitter as courses are added or removed.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fixed-Scale Operate Rule",
+        "body": "Because this workspace is an operate-mode planning instrument rather than an editorial landing page, type uses a disciplined fixed `15px`-anchored `rem` scale (`0.69rem` to `0.96rem`) instead of fluid viewport `clamp()` headlines.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sticky-Ledger Document Flow Rule",
+        "body": "`.ledger-app` uses `min-height: 100vh` normal document flow rather than viewport-trapped `overflow: hidden` pane scrollbars, while `.ledger-drop-zone` pins at `position: sticky; top: 0.65rem` so Appendix credit slots remain continuously visible beside the full timetable.",
+        "section": "layout"
+      },
+      {
+        "name": "The Ruled-Sheet Hierarchy Rule",
+        "body": "Separate adjacent zones with a tonal step (`#faf7f0` ↔ `#f1ece1` ↔ `#fffefa`) and a `1px` parchment hairline (`#d8cfc0`) or `3px double #bfb3a0` ledger divider before reaching for drop shadows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Warm-Sumi Shadow Rule",
+        "body": "Any shadow must derive from sumi ink (`rgba(31, 28, 24, ...)`) at low alpha (`0.04–0.12`); never use pure neutral black (`rgba(0, 0, 0, >0.15)`) or colored neon glows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hatched Overflow Rule",
+        "body": "Credits that exceed an Appendix Table 2 division cap (`GE > 2`, `GLA > 4`, `Intr > 4`) must always display `-45deg` diagonal amber hatching on both the 1-credit unit cell and the slotted course row so students never confuse raw enrolled credits with graduation-counted credits.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** layer surfaces through the archival paper ramp (`#faf7f0` paper → `#f1ece1` folio → `#fffefa` slip) separated by `1px` parchment hairlines (`#d8cfc0` and `#bfb3a0`) and the `3px double #bfb3a0` audit summary rule.",
+      "**Do** set every course code, `0.72rem` division stamp badge, credit counter, and time range in JetBrains Mono with `font-variant-numeric: tabular-nums`.",
+      "**Do** enclose every mineral division stamp (`0.06rem 0.32rem` padding, `3px` radius), course slip (`0.16rem 0.3rem` padding, `4px` radius), and audit pill in a complete four-sided `1px` border.",
+      "**Do** distinguish graduation-counted credits from uncounted cap overflow using `-45deg` diagonal amber hatching (`repeating-linear-gradient`) alongside explicit `counted / raw cr` ratios.",
+      "**Do** keep `.ledger-app` in `min-height: 100vh` normal document flow with `position: sticky; top: 0.65rem` on `.ledger-drop-zone` and `.single-day-period-stack` on mobile (`≤ 768px`), preserving `2px solid #b52f25` `:focus-visible` outlines and one-click `+`/`✓` actions alongside drag-and-drop."
+    ],
+    "donts": [
+      "**Don't** apply `3px–4px` colored left-border stripes (`border-left`) to course cards, slotted rows, or warning callouts.",
+      "**Don't** use generic SaaS pill radii (`9999px`), oversized card corners (`> 8px`), glassmorphism (`backdrop-filter`), or cool slate-blue neutral grays.",
+      "**Don't** flood large container backgrounds with saturated division colors; keep saturation confined to small mineral stamps, `22px × 9px` credit unit cells, and primary hanko buttons.",
+      "**Don't** merge raw enrolled credits and Appendix Table 2 counted credits into a single undifferentiated progress bar.",
+      "**Don't** lock `.ledger-app` to `height: 100vh; overflow: hidden` or trap the timetable and credit ledger inside nested vertical pane scrollbars."
+    ]
+  }
+}
