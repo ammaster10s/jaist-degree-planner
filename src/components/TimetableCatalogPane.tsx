@@ -10,6 +10,7 @@ import {
   Search,
 } from 'lucide-react';
 import { JAIST_CATALOG_2026, PERIOD_TIMES } from '../data/jaistCatalog2026';
+import type { HoverAnchorRect } from './CourseHoverCard';
 import type {
   CourseDivision,
   CourseOffering,
@@ -33,7 +34,11 @@ interface TimetableCatalogPaneProps {
   activeSlotId: string;
   hoveredOfferingId: string | null;
   onSelectSlot: (slotId: string) => void;
-  onHoverOffering: (offeringId: string | null, div: CourseDivision | null) => void;
+  onHoverOffering: (
+    offeringId: string | null,
+    div: CourseDivision | null,
+    anchorRect?: HoverAnchorRect | null
+  ) => void;
   onDragStartOffering: (offering: CourseOffering, sourceSlotId: string) => void;
   onDragEndOffering: () => void;
   onToggleCourseInSlot: (offering: CourseOffering, slotId: string) => void;
@@ -239,8 +244,18 @@ export const TimetableCatalogPane: React.FC<TimetableCatalogPaneProps> = ({
           onDragStartOffering(offering, targetSlotForAdd);
         }}
         onDragEnd={onDragEndOffering}
-        onMouseEnter={() => onHoverOffering(offering.id, isLockedRestricted ? null : effDiv)}
-        onMouseLeave={() => onHoverOffering(null, null)}
+        onMouseEnter={(e) => {
+          const rect = e.currentTarget.getBoundingClientRect();
+          onHoverOffering(offering.id, isLockedRestricted ? null : effDiv, {
+            top: rect.top,
+            bottom: rect.bottom,
+            left: rect.left,
+            right: rect.right,
+            width: rect.width,
+            height: rect.height,
+          });
+        }}
+        onMouseLeave={() => onHoverOffering(null, null, null)}
       >
         <div className="slip-top-row">
           <div className="slip-badges">
@@ -308,13 +323,14 @@ export const TimetableCatalogPane: React.FC<TimetableCatalogPaneProps> = ({
           )}
         </div>
 
-        <div className="slip-title" title={`${offering.title} (${offering.room ?? 'Ishikawa'})`}>
-          {offering.title}
-        </div>
+        <div className="slip-title">{offering.title}</div>
 
         {(!compactMatrix || elsewhere || hasClash) && (
           <div className="slip-meta">
             <span>
+              {!compactMatrix && offering.instructors
+                ? `${offering.instructors} · `
+                : ''}
               {offering.room ?? 'Ishikawa'}
               {offering.intensiveDates ? ` · ${offering.intensiveDates}` : ''}
               {!offering.offeredIn2026 ? ' · Alt. Year' : ''}

@@ -7,6 +7,7 @@ import {
   X,
 } from 'lucide-react';
 import { getRoadmapSlotsForIntake } from './data/jaistCatalog2026';
+import { CourseHoverCard, type HoverAnchorRect } from './components/CourseHoverCard';
 import { CreditLedgerPane } from './components/CreditLedgerPane';
 import { TimetableCatalogPane } from './components/TimetableCatalogPane';
 import { TopLedgerBar } from './components/TopLedgerBar';
@@ -97,9 +98,22 @@ export const App: React.FC = () => {
   }, [boards, activeBoard.id, diskHydrated]);
 
   const [hoveredOfferingId, setHoveredOfferingId] = useState<string | null>(null);
+  const [hoverAnchorRect, setHoverAnchorRect] = useState<HoverAnchorRect | null>(null);
   const [highlightedDivision, setHighlightedDivision] =
     useState<CourseDivision | null>(null);
   const [isDraggingCatalogCourse, setIsDraggingCatalogCourse] = useState(false);
+
+  // Clear floating hover card cleanly when scrolling
+  useEffect(() => {
+    if (!hoverAnchorRect) return;
+    const clearHover = () => {
+      setHoveredOfferingId(null);
+      setHoverAnchorRect(null);
+      setHighlightedDivision(null);
+    };
+    window.addEventListener('scroll', clearHover, { passive: true, capture: true });
+    return () => window.removeEventListener('scroll', clearHover, { capture: true });
+  }, [hoverAnchorRect]);
   const [mobilePane, setMobilePane] = useState<'schedule' | 'slots'>('schedule');
   const [importError, setImportError] = useState<string | null>(null);
 
@@ -556,12 +570,14 @@ export const App: React.FC = () => {
           activeSlotId={activeSlotId}
           hoveredOfferingId={hoveredOfferingId}
           onSelectSlot={setActiveSlotId}
-          onHoverOffering={(id, div) => {
+          onHoverOffering={(id, div, rect) => {
             setHoveredOfferingId(id);
             setHighlightedDivision(div);
+            setHoverAnchorRect(rect ?? null);
           }}
           onDragStartOffering={(off) => {
             setIsDraggingCatalogCourse(true);
+            setHoverAnchorRect(null);
             setHoveredOfferingId(off.id);
             setHighlightedDivision(
               resolveDivisionForMajor(
@@ -574,6 +590,7 @@ export const App: React.FC = () => {
           onDragEndOffering={() => {
             setIsDraggingCatalogCourse(false);
             setHoveredOfferingId(null);
+            setHoverAnchorRect(null);
             setHighlightedDivision(null);
           }}
           onToggleCourseInSlot={handleToggleCourseInSlot}
@@ -594,8 +611,25 @@ export const App: React.FC = () => {
             setMobilePane('schedule');
           }}
           onSwitchMinorOrIntern={handleSwitchMinorOrIntern}
+          onHoverOffering={(id, div, rect) => {
+            setHoveredOfferingId(id);
+            setHighlightedDivision(div);
+            setHoverAnchorRect(rect ?? null);
+          }}
         />
       </main>
+
+      {!isDraggingCatalogCourse &&
+        hoveredOfferingId &&
+        hoverAnchorRect &&
+        evaluation.catalogMap.get(hoveredOfferingId) && (
+          <CourseHoverCard
+            offering={evaluation.catalogMap.get(hoveredOfferingId)!}
+            anchorRect={hoverAnchorRect}
+            activeMajor={activeBoard.major}
+            isJaistHuman={activeBoard.subTrack === 'jaist-human'}
+          />
+        )}
     </div>
   );
 };

@@ -13,6 +13,7 @@ import type {
   PlannerBoard,
   RoadmapTermSlot,
 } from '../types/planner';
+import type { HoverAnchorRect } from './CourseHoverCard';
 import type { BoardEvaluation, EvaluatedEntry } from '../utils/creditEngine';
 import { DIVISION_META, TRACK_RULES } from '../utils/divisionMeta';
 
@@ -28,6 +29,11 @@ interface CreditLedgerPaneProps {
   onRemoveEntry: (entryId: string) => void;
   onJumpToSlot: (slotId: string) => void;
   onSwitchMinorOrIntern: (targetCode: 'S401' | 'S402') => void;
+  onHoverOffering?: (
+    offeringId: string | null,
+    div: CourseDivision | null,
+    anchorRect?: HoverAnchorRect | null
+  ) => void;
   onQuickFilterDivision?: (div: CourseDivision) => void;
 }
 
@@ -60,6 +66,7 @@ export const CreditLedgerPane: React.FC<CreditLedgerPaneProps> = ({
   onRemoveEntry,
   onJumpToSlot,
   onSwitchMinorOrIntern,
+  onHoverOffering,
 }) => {
   const [dragOverBucket, setDragOverBucket] = useState<CourseDivision | 'ANY' | null>(
     null
@@ -164,13 +171,27 @@ export const CreditLedgerPane: React.FC<CreditLedgerPaneProps> = ({
       .join(' ');
 
     return (
-      <div key={ev.entry.entryId} className={rowClasses}>
+      <div
+        key={ev.entry.entryId}
+        className={rowClasses}
+        onMouseEnter={(e) => {
+          if (!onHoverOffering) return;
+          const rect = e.currentTarget.getBoundingClientRect();
+          onHoverOffering(ev.offering.id, ev.effectiveDivision, {
+            top: rect.top,
+            bottom: rect.bottom,
+            left: rect.left,
+            right: rect.right,
+            width: rect.width,
+            height: rect.height,
+          });
+        }}
+        onMouseLeave={() => onHoverOffering?.(null, null, null)}
+      >
         <div className="slotted-main-line">
           <div className="slotted-title-wrap">
             <span className="slip-code">{ev.offering.code}</span>
-            <span className="slotted-title" title={ev.offering.title}>
-              {ev.offering.title}
-            </span>
+            <span className="slotted-title">{ev.offering.title}</span>
           </div>
 
           <div className="slotted-controls">
