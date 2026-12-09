@@ -1801,6 +1801,255 @@ select {
   color: var(--state-warn-ink);
 }
 
+/* ==================== PERSONAL WEEKLY SCHEDULE & CALENDAR EXPORT ==================== */
+.weekly-export-wrap {
+  padding: 0.7rem 0.9rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.weekly-export-bar {
+  padding: 0.55rem 0.75rem;
+  background-color: var(--bg-paper);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.weekly-options-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.weekly-check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  cursor: pointer;
+}
+
+.weekly-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.weekly-feedback-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.42rem 0.65rem;
+  background-color: var(--state-done-bg);
+  border: 1px solid var(--state-done-border);
+  border-radius: var(--radius-sm);
+  color: var(--state-done-ink);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.weekly-print-header {
+  display: none;
+}
+
+.weekly-grid-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-sm);
+}
+
+.weekly-calendar-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.weekly-calendar-table th,
+.weekly-calendar-table td {
+  border-bottom: 1px solid var(--rule-hairline);
+  border-right: 1px solid var(--rule-hairline);
+  vertical-align: top;
+}
+
+.weekly-calendar-table tr:last-child td {
+  border-bottom: none;
+}
+
+.weekly-calendar-table th:last-child,
+.weekly-calendar-table td:last-child {
+  border-right: none;
+}
+
+.weekly-calendar-table thead th {
+  background-color: var(--bg-folio);
+  padding: 0.42rem 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  text-align: left;
+}
+
+.weekly-calendar-table thead th.weekly-period-col {
+  width: 112px;
+}
+
+.weekly-period-label {
+  padding: 0.45rem 0.5rem;
+  background-color: var(--bg-paper);
+}
+
+.weekly-period-name {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.weekly-period-time {
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  margin-top: 0.1rem;
+}
+
+.weekly-tutorial-row .weekly-period-label {
+  background-color: var(--bg-folio);
+}
+
+.weekly-cell {
+  padding: 0.32rem;
+  background-color: var(--bg-slip);
+  min-height: 58px;
+}
+
+.weekly-cell-tutorial {
+  background-color: var(--bg-paper);
+}
+
+.weekly-cell-clash {
+  background-color: var(--state-danger-bg);
+}
+
+.weekly-event-card {
+  background-color: var(--bg-paper);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.34rem 0.42rem;
+  margin-bottom: 0.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+}
+
+.weekly-event-card:last-child {
+  margin-bottom: 0;
+}
+
+.weekly-event-tutorial {
+  background-color: var(--bg-folio);
+  border-style: dashed;
+  border-color: var(--rule-strong);
+}
+
+.weekly-event-clash {
+  background-color: var(--state-danger-bg);
+  border-color: var(--state-danger-border);
+}
+
+.weekly-event-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem;
+}
+
+.weekly-event-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ink-primary);
+}
+
+.weekly-event-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+  font-size: 0.72rem;
+  color: var(--ink-secondary);
+}
+
+.weekly-footer-notes {
+  padding: 0.55rem 0.7rem;
+  background-color: var(--bg-paper);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+}
+
+.weekly-exam-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+}
+
+.weekly-exam-chips {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+@media print {
+  .sumi-topbar,
+  .summary-ribbon,
+  .inline-drawer,
+  .mobile-pane-switcher,
+  .ledger-drop-zone,
+  .roadmap-strip,
+  .catalog-toolbar,
+  .timetable-meta-bar,
+  .pane-header,
+  .course-hover-card,
+  .no-print {
+    display: none !important;
+  }
+
+  .ledger-app,
+  .workspace-grid,
+  .pane-sheet {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: var(--bg-slip) !important;
+  }
+
+  .weekly-print-header {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 0.4rem;
+    margin-bottom: 0.45rem;
+    border-bottom: 2px solid var(--ink-primary);
+    font-size: 0.82rem;
+    color: var(--ink-primary);
+  }
+}
+
 @media (max-width: 768px) {
   .course-hover-card {
     display: none;

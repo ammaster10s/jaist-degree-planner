@@ -594,6 +594,7 @@ export const App: React.FC = () => {
             setHighlightedDivision(null);
           }}
           onToggleCourseInSlot={handleToggleCourseInSlot}
+          onRemoveEntry={handleRemoveEntry}
         />
 
         <CreditLedgerPane

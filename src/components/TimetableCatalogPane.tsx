@@ -1,7 +1,9 @@
 import React, { useMemo, useState } from 'react';
 import {
   AlertTriangle,
+  CalendarArrowDown,
   CalendarDays,
+  CalendarRange,
   Check,
   LayoutGrid,
   List,
@@ -11,6 +13,12 @@ import {
 } from 'lucide-react';
 import { JAIST_CATALOG_2026, PERIOD_TIMES } from '../data/jaistCatalog2026';
 import type { HoverAnchorRect } from './CourseHoverCard';
+import { WeeklyScheduleView } from './WeeklyScheduleView';
+import {
+  downloadTermIcs,
+  generateTermIcs,
+  getEnrolledOfferingsForSlot,
+} from '../utils/calendarExport';
 import type {
   CourseDivision,
   CourseOffering,
@@ -42,6 +50,7 @@ interface TimetableCatalogPaneProps {
   onDragStartOffering: (offering: CourseOffering, sourceSlotId: string) => void;
   onDragEndOffering: () => void;
   onToggleCourseInSlot: (offering: CourseOffering, slotId: string) => void;
+  onRemoveEntry: (entryId: string) => void;
 }
 
 const WEEKDAYS: Weekday[] = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'];
@@ -69,11 +78,12 @@ export const TimetableCatalogPane: React.FC<TimetableCatalogPaneProps> = ({
   onDragStartOffering,
   onDragEndOffering,
   onToggleCourseInSlot,
+  onRemoveEntry,
 }) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [divisionFilter, setDivisionFilter] = useState<'ALL' | CourseDivision>('ALL');
   const [langFilter, setLangFilter] = useState<'ALL' | 'EN' | 'JP'>('ALL');
-  const [viewMode, setViewMode] = useState<'matrix' | 'cards'>('matrix');
+  const [viewMode, setViewMode] = useState<'matrix' | 'cards' | 'weekly'>('matrix');
   const [dayFilter, setDayFilter] = useState<'ALL' | Weekday>(() =>
     typeof window !== 'undefined' && window.innerWidth <= 768 ? 'Mon' : 'ALL'
   );
@@ -176,6 +186,27 @@ export const TimetableCatalogPane: React.FC<TimetableCatalogPaneProps> = ({
     activeSlot.term === '2-2';
 
   const effectiveView = isRegularWeeklyTerm ? viewMode : 'cards';
+
+  const enrolledInActiveSlotCount = useMemo(
+    () =>
+      getEnrolledOfferingsForSlot(board, evaluation, roadmapSlots, activeSlot).length,
+    [board, evaluation, roadmapSlots, activeSlot]
+  );
+
+  const handleQuickExportIcs = () => {
+    const { icsContent, filename } = generateTermIcs({
+      board,
+      evaluation,
+      roadmapSlots,
+      activeSlot,
+      options: {
+        includeTutorials: true,
+        includeExams: true,
+        applySubstituteDays: true,
+      },
+    });
+    downloadTermIcs(icsContent, filename);
+  };
 
   // Hovered offering's meetings so we can highlight paired Mon/Wed or Tue/Thu cells!
   const hoveredMeetings = useMemo(() => {
@@ -477,6 +508,15 @@ export const TimetableCatalogPane: React.FC<TimetableCatalogPaneProps> = ({
                 <List size={13} strokeWidth={1.75} />
                 List ({filteredOfferings.length})
               </button>
+              <button
+                type="button"
+                className={`seg-btn ${viewMode === 'weekly' ? 'seg-btn-active' : ''}`}
+                onClick={() => setViewMode('weekly')}
+                title="View your personal weekly schedule with Period 3 Tutorial Hours and export to .ics calendar"
+              >
+                <CalendarRange size={13} strokeWidth={1.75} />
+                My Weekly ({enrolledInActiveSlotCount})
+              </button>
             </div>
           )}
         </div>
@@ -586,24 +626,48 @@ export const TimetableCatalogPane: React.FC<TimetableCatalogPaneProps> = ({
         </span>
 
         {isRegularWeeklyTerm && (
-          <span
-            className="code-mono"
-            style={{
-              fontWeight: 700,
-              color: activeLoad?.exceedsRecommended10
-                ? 'var(--state-warn-ink)'
-                : 'var(--ink-primary)',
-            }}
-          >
-            Term Elective Load: {activeLoad?.regCapTargetCredits ?? 0} / 10 cr rec.
-            {activeLoad?.exceedsRecommended10 ? ' (Above 10 cr guideline)' : ''}
-          </span>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+            <span
+              className="code-mono"
+              style={{
+                fontWeight: 700,
+                color: activeLoad?.exceedsRecommended10
+                  ? 'var(--state-warn-ink)'
+                  : 'var(--ink-primary)',
+              }}
+            >
+              Term Elective Load: {activeLoad?.regCapTargetCredits ?? 0} / 10 cr rec.
+              {activeLoad?.exceedsRecommended10 ? ' (Above 10 cr guideline)' : ''}
+            </span>
+            {enrolledInActiveSlotCount > 0 && effectiveView !== 'weekly' && (
+              <button
+                type="button"
+                className="term-jump-pill"
+                style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}
+                onClick={handleQuickExportIcs}
+                title="Download .ics calendar for your enrolled courses in this term (includes Period 3 Tutorial Hours, Exam dates & JAIST substitute days)"
+              >
+                <CalendarArrowDown size={12} strokeWidth={1.9} />
+                Export .ics
+              </button>
+            )}
+          </div>
         )}
       </div>
 
-      {/* Official JAIST Mon-Fri x Period 1-5 Matrix, Single-Day Vertical Period Stack, OR Card List */}
+      {/* Personal Weekly Calendar, Official Mon-Fri Matrix, Single-Day Stack, OR Card List */}
       <div className="pane-scroll-body">
-        {effectiveView === 'matrix' && dayFilter !== 'ALL' ? (
+        {effectiveView === 'weekly' ? (
+          <WeeklyScheduleView
+            board={board}
+            evaluation={evaluation}
+            roadmapSlots={roadmapSlots}
+            activeSlot={activeSlot}
+            onRemoveEntry={onRemoveEntry}
+            onHoverOffering={onHoverOffering}
+            onSwitchToTimetable={() => setViewMode('matrix')}
+          />
+        ) : effectiveView === 'matrix' && dayFilter !== 'ALL' ? (
           <div className="single-day-period-stack">
             {([1, 2, 'tutorial', 4, 5] as const).map((p) => {
               if (p === 'tutorial') {
