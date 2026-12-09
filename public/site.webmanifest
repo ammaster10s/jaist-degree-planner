@@ -1,0 +1,29 @@
+{
+  "name": "JAIST Credit Ledger — 2026–2027 Degree Completion Planner",
+  "short_name": "JAIST Planner",
+  "description": "Interactive JAIST Ishikawa Campus 2026–2027 timetable, Appendix Table 1 & 2 credit ledger, and weekly .ics calendar exporter.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#00559e",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

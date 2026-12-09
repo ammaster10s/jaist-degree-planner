@@ -159,9 +159,14 @@ export const TopLedgerBar: React.FC<TopLedgerBarProps> = ({
     <>
       <header className="sumi-topbar">
         <div className="brand-cluster">
-          <div className="hanko-mark" aria-hidden="true">
-            履修
-          </div>
+          <img
+            src="./favicon.svg"
+            alt=""
+            aria-hidden="true"
+            className="brand-app-icon"
+            width={32}
+            height={32}
+          />
           <div>
             <h1 className="app-title">JAIST Credit Ledger</h1>
             <p className="app-subtitle">2026–2027 Ishikawa Curriculum</p>
